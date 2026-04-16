@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anil Électricité Générale – Électricien à Niort (79)</title>
+<meta name="description" content="Artisan électricien à Niort – Travaux neufs, rénovation, mise aux normes, motorisation. Devis gratuit. SIRET 93942556700012.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Poppins', sans-serif; color: #1a1a2e; background: #fff; overflow-x: hidden; }
+:root {
+  --jaune: #f5c518; --jaune-fonce: #d4a800;
+  --bleu: #1a1a2e; --bleu-moyen: #16213e;
+  --gris-clair: #f7f8fc; --gris: #6b7280; --blanc: #fff;
+  --ombre: 0 4px 24px rgba(0,0,0,0.08);
+  --ombre-forte: 0 8px 40px rgba(0,0,0,0.15);
+}
+/* TOPBAR */
+.topbar { background: var(--bleu); padding: 0.5rem 2rem; display: flex; align-items: center; justify-content: flex-end; gap: 2rem; }
+.topbar a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.78rem; display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+.topbar a:hover { color: var(--jaune); }
+/* NAV */
+nav { background: var(--blanc); box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 200; }
+.nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 2rem; height: 70px; }
+.nav-logo { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; }
+.logo-bolt { width: 40px; height: 40px; background: var(--jaune); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+.logo-text strong { display: block; font-size: 1.05rem; font-weight: 700; color: var(--bleu); }
+.logo-text span { font-size: 0.7rem; color: var(--gris); text-transform: uppercase; letter-spacing: 0.08em; }
+.nav-menu { list-style: none; display: flex; align-items: center; gap: 0.2rem; }
+.nav-menu > li { position: relative; }
+.nav-menu > li > a { display: flex; align-items: center; gap: 0.3rem; padding: 0.5rem 0.9rem; color: var(--bleu); text-decoration: none; font-size: 0.85rem; font-weight: 500; border-radius: 6px; transition: background 0.2s, color 0.2s; }
+.nav-menu > li > a:hover { background: var(--gris-clair); color: var(--jaune-fonce); }
+.has-dropdown > a::after { content: ' ▾'; font-size: 0.65rem; opacity: 0.5; }
+.dropdown { display: none; position: absolute; top: calc(100% + 4px); left: 0; background: var(--blanc); border-radius: 10px; box-shadow: var(--ombre-forte); min-width: 200px; padding: 0.5rem; z-index: 999; }
+.has-dropdown:hover .dropdown { display: block; }
+.dropdown a { display: block; padding: 0.55rem 1rem; font-size: 0.82rem; color: var(--bleu); text-decoration: none; border-radius: 6px; transition: background 0.15s; }
+.dropdown a:hover { background: var(--gris-clair); color: var(--jaune-fonce); }
+.nav-cta { background: var(--jaune) !important; color: var(--bleu) !important; font-weight: 600 !important; padding: 0.55rem 1.3rem !important; border-radius: 8px !important; }
+.nav-cta:hover { background: var(--jaune-fonce) !important; }
+/* HERO */
+.hero { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%); position: relative; overflow: hidden; padding: 4rem 2rem 3rem; }
+.hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(245,197,24,0.1) 0%, transparent 70%); pointer-events: none; }
+.hero-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 400px; gap: 4rem; align-items: center; }
+.hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(245,197,24,0.15); border: 1px solid rgba(245,197,24,0.3); color: var(--jaune); font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.4rem 1rem; border-radius: 100px; margin-bottom: 1.5rem; }
+.hero h1 { font-size: clamp(1.9rem, 3.5vw, 3rem); font-weight: 700; color: var(--blanc); line-height: 1.2; margin-bottom: 0.4rem; }
+.hero h1 span { color: var(--jaune); }
+.hero h2 { font-size: clamp(1rem, 2vw, 1.25rem); font-weight: 400; color: rgba(255,255,255,0.6); margin-bottom: 1.6rem; }
+.hero-desc { font-size: 0.88rem; line-height: 1.75; color: rgba(255,255,255,0.5); max-width: 480px; margin-bottom: 2rem; }
+.hero-phone { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 2rem; }
+.ph-ico { width: 46px; height: 46px; background: rgba(245,197,24,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+.ph-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.5); display: block; margin-bottom: 0.15rem; }
+.hero-phone a { font-size: 1.5rem; font-weight: 700; color: var(--jaune); text-decoration: none; }
+.hero-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.7); font-size: 0.75rem; padding: 0.3rem 0.9rem; border-radius: 100px; }
+/* HERO FORM */
+.hero-form-wrap { background: var(--blanc); border-radius: 16px; padding: 2rem; box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+.hero-form-wrap h3 { font-size: 1.1rem; font-weight: 700; color: var(--bleu); margin-bottom: 0.2rem; text-align: center; }
+.hero-form-wrap > p { font-size: 0.78rem; color: var(--gris); text-align: center; margin-bottom: 1.4rem; }
+.hf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.hf-group { margin-bottom: 0.8rem; }
+.hf-group label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--gris); margin-bottom: 0.3rem; font-weight: 500; }
+.hf-group input, .hf-group textarea, .hf-group select { width: 100%; padding: 0.65rem 0.9rem; border: 1.5px solid #e5e7eb; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 0.82rem; color: var(--bleu); background: var(--gris-clair); transition: border-color 0.2s; outline: none; }
+.hf-group input:focus, .hf-group textarea:focus, .hf-group select:focus { border-color: var(--jaune); background: var(--blanc); }
+.hf-group textarea { min-height: 70px; resize: none; }
+.btn-form { width: 100%; background: var(--jaune); color: var(--bleu); border: none; padding: 0.85rem; font-family: 'Poppins', sans-serif; font-size: 0.9rem; font-weight: 700; border-radius: 8px; cursor: pointer; transition: background 0.2s, transform 0.15s; }
+.btn-form:hover { background: var(--jaune-fonce); transform: translateY(-1px); }
+.form-mini-note { font-size: 0.68rem; color: var(--gris); text-align: center; margin-top: 0.5rem; }
+/* CONFIANCE */
+.confiance { background: var(--gris-clair); padding: 1.4rem 2rem; }
+.confiance-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
+.conf-item { display: flex; align-items: center; gap: 0.7rem; font-size: 0.82rem; color: var(--gris); font-weight: 500; }
+.conf-ico { width: 34px; height: 34px; background: var(--jaune); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0; }
+/* SECTIONS */
+.section { padding: 5rem 2rem; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-header { text-align: center; margin-bottom: 3.5rem; }
+.section-pre { display: inline-block; background: rgba(245,197,24,0.12); color: #a07c00; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; padding: 0.3rem 1rem; border-radius: 100px; margin-bottom: 0.8rem; }
+.section-header h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700; color: var(--bleu); line-height: 1.2; margin-bottom: 0.8rem; }
+.section-header p { font-size: 0.95rem; color: var(--gris); line-height: 1.7; max-width: 580px; margin: 0 auto; }
+/* PRÉSENTATION */
+#presentation { background: var(--blanc); }
+.pres-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.pres-text h2 { font-size: clamp(1.5rem, 2.5vw, 2.1rem); font-weight: 700; color: var(--bleu); line-height: 1.25; margin-bottom: 1rem; }
+.pres-text h2 span { color: var(--jaune-fonce); }
+.pres-text p { font-size: 0.9rem; color: var(--gris); line-height: 1.8; margin-bottom: 1rem; }
+.pres-list { list-style: none; margin-bottom: 2rem; }
+.pres-list li { display: flex; align-items: flex-start; gap: 0.8rem; font-size: 0.88rem; color: var(--bleu); padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; }
+.pres-list li:last-child { border-bottom: none; }
+.pres-check { width: 20px; height: 20px; flex-shrink: 0; background: var(--jaune); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; font-weight: 700; color: var(--bleu); margin-top: 2px; }
+.btn-cta { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--jaune); color: var(--bleu); text-decoration: none; padding: 0.85rem 2rem; border-radius: 10px; font-weight: 700; font-size: 0.9rem; box-shadow: 0 4px 16px rgba(245,197,24,0.35); transition: background 0.2s, transform 0.15s; }
+.btn-cta:hover { background: var(--jaune-fonce); transform: translateY(-2px); }
+.pres-card { background: var(--bleu); border-radius: 16px; padding: 2.5rem; color: var(--blanc); position: relative; overflow: hidden; }
+.pres-card::before { content: ''; position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(245,197,24,0.1); border-radius: 50%; }
+.big-bolt { font-size: 5rem; display: block; text-align: center; margin-bottom: 1.5rem; position: relative; z-index: 1; }
+.pres-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; position: relative; z-index: 1; }
+.pres-stat { background: rgba(255,255,255,0.07); border-radius: 10px; padding: 1rem; text-align: center; }
+.pres-stat strong { display: block; font-size: 1.6rem; font-weight: 700; color: var(--jaune); line-height: 1; margin-bottom: 0.25rem; }
+.pres-stat span { font-size: 0.7rem; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.08em; }
+.siret-badge { display: flex; align-items: center; gap: 0.8rem; background: rgba(255,255,255,0.07); border-radius: 10px; padding: 0.9rem 1rem; margin-top: 1rem; position: relative; z-index: 1; }
+.siret-badge span { font-size: 0.72rem; color: rgba(255,255,255,0.5); }
+.siret-badge strong { font-size: 0.82rem; color: var(--jaune); }
+/* SERVICES */
+#services { background: var(--gris-clair); }
+.services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.serv-card { background: var(--blanc); border-radius: 14px; padding: 2rem 1.5rem; text-align: center; box-shadow: var(--ombre); transition: transform 0.25s, box-shadow 0.25s; cursor: default; position: relative; overflow: hidden; }
+.serv-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--jaune); transform: scaleX(0); transform-origin: left; transition: transform 0.3s; }
+.serv-card:hover { transform: translateY(-4px); box-shadow: var(--ombre-forte); }
+.serv-card:hover::after { transform: scaleX(1); }
+.serv-ico { width: 64px; height: 64px; background: rgba(245,197,24,0.12); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 1.2rem; transition: background 0.25s; }
+.serv-card:hover .serv-ico { background: var(--jaune); }
+.serv-card h3 { font-size: 0.92rem; font-weight: 700; color: var(--bleu); margin-bottom: 0.6rem; }
+.serv-card p { font-size: 0.78rem; color: var(--gris); line-height: 1.65; }
+/* PROCESSUS */
+#processus { background: var(--blanc); }
+.proc-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; position: relative; }
+.proc-steps::before { content: ''; position: absolute; top: 36px; left: calc(16.66% + 20px); right: calc(16.66% + 20px); height: 2px; background: repeating-linear-gradient(90deg, var(--jaune) 0, var(--jaune) 8px, transparent 8px, transparent 16px); }
+.proc-step { text-align: center; padding: 1.5rem; }
+.proc-num { width: 72px; height: 72px; background: var(--bleu); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; font-size: 1.5rem; font-weight: 700; color: var(--jaune); position: relative; z-index: 1; border: 4px solid var(--blanc); box-shadow: 0 0 0 3px var(--jaune); }
+.proc-ico { font-size: 1.5rem; display: block; margin-bottom: 0.5rem; }
+.proc-step h3 { font-size: 1rem; font-weight: 700; color: var(--bleu); margin-bottom: 0.6rem; }
+.proc-step p { font-size: 0.82rem; color: var(--gris); line-height: 1.65; }
+/* AVIS */
+#avis { background: var(--gris-clair); }
+.avis-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 1.5rem; }
+.avis-card { background: var(--blanc); border-radius: 14px; padding: 1.8rem; box-shadow: var(--ombre); }
+.avis-stars { color: var(--jaune); font-size: 1rem; margin-bottom: 0.8rem; letter-spacing: 0.1em; }
+.avis-card p { font-size: 0.85rem; color: var(--gris); line-height: 1.7; margin-bottom: 1.2rem; font-style: italic; }
+.avis-author { display: flex; align-items: center; gap: 0.8rem; }
+.avis-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--bleu); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: var(--jaune); flex-shrink: 0; }
+.avis-author strong { display: block; font-size: 0.85rem; font-weight: 600; color: var(--bleu); }
+.avis-author span { font-size: 0.72rem; color: var(--gris); }
+.avis-note { text-align: center; font-size: 0.85rem; color: var(--gris); }
+.avis-note strong { color: var(--bleu); }
+/* ZONE */
+#zone { background: var(--bleu); }
+#zone .section-pre { background: rgba(245,197,24,0.15); color: var(--jaune); }
+#zone .section-header h2 { color: var(--blanc); }
+#zone .section-header p { color: rgba(255,255,255,0.5); }
+.zone-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
+.zone-chip { padding: 0.5rem 1.2rem; border-radius: 100px; font-size: 0.82rem; font-weight: 500; transition: all 0.2s; cursor: default; }
+.zone-chip.main { background: var(--jaune); color: var(--bleu); }
+.zone-chip.normal { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); color: rgba(255,255,255,0.7); }
+.zone-chip.normal:hover { background: rgba(245,197,24,0.15); border-color: rgba(245,197,24,0.3); color: var(--jaune); }
+/* CONTACT */
+#contact { background: var(--blanc); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: start; }
+.ci-cards { display: flex; flex-direction: column; gap: 1rem; }
+.ci-card { display: flex; align-items: flex-start; gap: 1rem; padding: 1.2rem 1.4rem; background: var(--gris-clair); border-radius: 12px; transition: box-shadow 0.2s; }
+.ci-card:hover { box-shadow: var(--ombre); }
+.ci-ico { width: 42px; height: 42px; flex-shrink: 0; background: var(--jaune); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+.ci-text strong { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gris); margin-bottom: 0.2rem; }
+.ci-text span, .ci-text a { font-size: 0.9rem; color: var(--bleu); font-weight: 500; text-decoration: none; line-height: 1.5; display: block; }
+.ci-text a:hover { color: var(--jaune-fonce); }
+.contact-form { background: var(--gris-clair); border-radius: 16px; padding: 2.5rem; }
+.contact-form h3 { font-size: 1.2rem; font-weight: 700; color: var(--bleu); margin-bottom: 0.3rem; }
+.contact-form > p { font-size: 0.82rem; color: var(--gris); margin-bottom: 1.8rem; }
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.cf-group { margin-bottom: 1rem; }
+.cf-group label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--gris); margin-bottom: 0.35rem; font-weight: 500; }
+.cf-group input, .cf-group textarea, .cf-group select { width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #e5e7eb; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 0.85rem; color: var(--bleu); background: var(--blanc); transition: border-color 0.2s; outline: none; }
+.cf-group input:focus, .cf-group textarea:focus, .cf-group select:focus { border-color: var(--jaune); }
+.cf-group textarea { min-height: 110px; resize: vertical; }
+.btn-cf { width: 100%; background: var(--bleu); color: var(--blanc); border: none; padding: 1rem; font-family: 'Poppins', sans-serif; font-size: 0.9rem; font-weight: 700; border-radius: 10px; cursor: pointer; transition: background 0.2s, transform 0.15s; }
+.btn-cf:hover { background: #0f3460; transform: translateY(-1px); }
+.form-ok { display: none; text-align: center; padding: 2.5rem 1rem; }
+.form-ok .ok-ico { font-size: 3rem; margin-bottom: 0.8rem; display: block; }
+.form-ok strong { font-size: 1.1rem; color: var(--bleu); display: block; margin-bottom: 0.4rem; }
+.form-ok p { font-size: 0.85rem; color: var(--gris); }
+/* FOOTER */
+footer { background: var(--bleu); padding: 3rem 2rem 1.5rem; }
+.footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 2rem; }
+.footer-brand p { font-size: 0.8rem; line-height: 1.7; margin-top: 1rem; color: rgba(255,255,255,0.4); }
+.footer-col h4 { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.65); margin-bottom: 1rem; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.5rem; }
+.footer-col ul a { font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.2s; }
+.footer-col ul a:hover { color: var(--jaune); }
+.footer-bottom { max-width: 1200px; margin: 0 auto; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+.footer-bottom p { font-size: 0.72rem; color: rgba(255,255,255,0.3); }
+/* ANIMATIONS */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.fade-in.visible { opacity: 1; transform: none; }
+/* BURGER BUTTON */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px; height: 40px;
+  background: none; border: none;
+  cursor: pointer; padding: 4px;
+  border-radius: 8px;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+.burger:hover { background: var(--gris-clair); }
+.burger span {
+  display: block; width: 22px; height: 2px;
+  background: var(--bleu); border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.2s ease, width 0.3s ease;
+  transform-origin: center;
+}
+.burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* MOBILE MENU DRAWER */
+.mobile-menu {
+  display: none;
+  position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+  background: var(--blanc);
+  z-index: 150;
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  padding: 1.5rem 1.5rem 3rem;
+}
+.mobile-menu.open { transform: translateX(0); }
+.mobile-menu ul { list-style: none; }
+.mobile-menu ul li { border-bottom: 1px solid #f0f0f0; }
+.mobile-menu ul li:last-child { border-bottom: none; }
+.mobile-menu ul li a {
+  display: block; padding: 1rem 0.5rem;
+  font-size: 1rem; font-weight: 500; color: var(--bleu);
+  text-decoration: none; transition: color 0.2s;
+}
+.mobile-menu ul li a:hover { color: var(--jaune-fonce); }
+.mobile-menu .mob-sub {
+  padding: 0.5rem 0 0.5rem 1rem;
+  border-top: 1px solid #f7f7f7;
+}
+.mobile-menu .mob-sub a {
+  font-size: 0.88rem; font-weight: 400;
+  color: var(--gris); padding: 0.5rem 0.5rem;
+  border-bottom: none;
+}
+.mobile-menu .mob-sub a:hover { color: var(--jaune-fonce); }
+.mobile-menu .mob-cta {
+  display: block; margin-top: 1.5rem;
+  background: var(--jaune); color: var(--bleu) !important;
+  text-align: center; padding: 1rem !important;
+  border-radius: 10px; font-weight: 700 !important;
+  font-size: 1rem !important; border-bottom: none !important;
+}
+.mobile-menu .mob-cta:hover { background: var(--jaune-fonce) !important; }
+.mob-toggle { display: flex; justify-content: space-between; align-items: center; }
+.mob-arrow { font-size: 0.7rem; transition: transform 0.25s; opacity: 0.5; }
+.mob-toggle.open .mob-arrow { transform: rotate(180deg); }
+  display: flex; align-items: center; gap: 0.8rem;
+  margin-top: 2rem; padding: 1rem 0.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+.mob-phone .ph-ico { width: 38px; height: 38px; background: rgba(245,197,24,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+.mob-phone .ph-label { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gris); display: block; }
+.mob-phone a { font-size: 1.1rem; font-weight: 700; color: var(--jaune-fonce); text-decoration: none; }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-form-wrap { max-width: 480px; margin: 0 auto; }
+  .pres-grid { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .topbar { display: none; }
+  .nav-menu { display: none; }
+  .burger { display: flex; }
+  .mobile-menu { display: block; }
+  body.menu-open { overflow: hidden; }
+  .hero { padding: 2rem 1.5rem; }
+  .section { padding: 3.5rem 1.5rem; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .proc-steps, .avis-grid { grid-template-columns: 1fr; }
+  .proc-steps::before { display: none; }
+  .hf-row { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; }
+  .confiance-inner { gap: 1.5rem; justify-content: flex-start; }
+  #contact > .section-inner > div[style] { grid-template-columns: 1fr 1fr !important; }
+}
+@media (max-width: 480px) {
+  .services-grid { grid-template-columns: 1fr; }
+  #contact > .section-inner > div[style] { grid-template-columns: 1fr !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="tel:+33">📞 À compléter</a>
+  <a href="mailto:contact@anil-electricite.fr">✉️ À compléter</a>
+  <a href="https://www.instagram.com/anil_electricite_generale/" target="_blank" rel="noopener">📸 @anil_electricite_generale</a>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="logo-bolt">⚡</div>
+      <div class="logo-text">
+        <strong>Anil Électricité Générale</strong>
+        <span>Artisan électricien — Niort (79)</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="#presentation">Accueil</a></li>
+      <li class="has-dropdown">
+        <a href="#services">Services</a>
+        <div class="dropdown">
+          <a href="#services">Rénovation</a>
+          <a href="#services">Construction neuve</a>
+          <a href="#services">Mise aux normes</a>
+          <a href="#services">Tableau électrique</a>
+          <a href="#services">Motorisation &amp; Visiophone</a>
+          <a href="#services">Courant faible</a>
+        </div>
+      </li>
+      <li><a href="#avis">Avis clients</a></li>
+      <li><a href="#zone">Zone d'intervention</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="nav-cta">Devis gratuit</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <ul>
+    <li><a href="#presentation" class="mob-link">Accueil</a></li>
+    <li>
+      <a href="#services" class="mob-link mob-toggle" id="mob-services-toggle">Services <span class="mob-arrow">▾</span></a>
+      <div class="mob-sub" id="mob-services-sub" style="display:none;">
+        <a href="#services" class="mob-link">Rénovation</a>
+        <a href="#services" class="mob-link">Construction neuve</a>
+        <a href="#services" class="mob-link">Mise aux normes</a>
+        <a href="#services" class="mob-link">Tableau électrique</a>
+        <a href="#services" class="mob-link">Motorisation &amp; Visiophone</a>
+        <a href="#services" class="mob-link">Courant faible</a>
+      </div>
+    </li>
+    <li><a href="#avis" class="mob-link">Avis clients</a></li>
+    <li><a href="#zone" class="mob-link">Zone d'intervention</a></li>
+    <li><a href="#contact" class="mob-link">Contact</a></li>
+  </ul>
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});closeMobileMenu();return false;" class="mob-cta">⚡ Demander un devis gratuit</a>
+  <div class="mob-phone">
+    <div class="ph-ico">📞</div>
+    <div>
+      <span class="ph-label">Ligne directe</span>
+      <a href="tel:+33">À compléter</a>
+    </div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">⚡ Artisan électricien à Niort</div>
+      <h1>Votre expert <span>Électricité</span></h1>
+      <h2>sur Niort et les Deux-Sèvres (79)</h2>
+      <p class="hero-desc">Spécialisé en travaux neufs et rénovation, Anil Électricité Générale réalise vos installations avec précision, du tableau électrique à la motorisation de portail.</p>
+      <div class="hero-phone">
+        <div class="ph-ico">📞</div>
+        <div>
+          <span class="ph-label">Ligne directe</span>
+          <a href="tel:+33">À compléter</a>
+        </div>
+      </div>
+      <div class="hero-chips">
+        <span class="chip">✓ Devis gratuit</span>
+        <span class="chip">✓ Particuliers &amp; professionnels</span>
+        <span class="chip">✓ Neuf &amp; rénovation</span>
+        <span class="chip">✓ Artisan enregistré</span>
+      </div>
+    </div>
+    <div class="hero-form-wrap">
+      <h3>Demander un devis</h3>
+      <p>Gratuit &amp; sans engagement — réponse sous 24h</p>
+      <form id="hero-form" onsubmit="submitForm(event,'hero-form','hero-ok')">
+        <div class="hf-row">
+          <div class="hf-group"><label>Prénom</label><input type="text" placeholder="Jean" required></div>
+          <div class="hf-group"><label>Nom</label><input type="text" placeholder="Dupont"></div>
+        </div>
+        <div class="hf-group"><label>Email</label><input type="email" placeholder="jean@email.fr" required></div>
+        <div class="hf-group"><label>Téléphone</label><input type="tel" placeholder="06 xx xx xx xx"></div>
+        <div class="hf-group"><label>Votre demande</label><textarea placeholder="Décrivez votre projet…"></textarea></div>
+        <button type="submit" class="btn-form">Envoyer ma demande →</button>
+        <p class="form-mini-note">🔒 Vos données restent confidentielles</p>
+      </form>
+      <div id="hero-ok" class="form-ok"><span class="ok-ico">⚡</span><strong>Demande envoyée !</strong><p>Nous vous recontactons très rapidement.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="confiance">
+  <div class="confiance-inner">
+    <div class="conf-item"><div class="conf-ico">🛡️</div><span>Artisan enregistré SIRET</span></div>
+    <div class="conf-item"><div class="conf-ico">📋</div><span>Devis 100% gratuit</span></div>
+    <div class="conf-item"><div class="conf-ico">🏠</div><span>Neuf &amp; rénovation</span></div>
+    <div class="conf-item"><div class="conf-ico">📍</div><span>Basé à Niort (79)</span></div>
+    <div class="conf-item"><div class="conf-ico">⭐</div><span>Particuliers &amp; pros</span></div>
+  </div>
+</div>
+
+<section class="section" id="presentation">
+  <div class="section-inner">
+    <div class="pres-grid">
+      <div class="pres-text fade-in">
+        <h2>Faites confiance à <span>Anil Électricité Générale</span></h2>
+        <p>Artisan électricien basé à Niort dans les Deux-Sèvres, je mets mon expérience à votre service pour tous vos travaux d'électricité, en construction neuve comme en rénovation.</p>
+        <p>Je vous garantis un travail soigné, réalisé dans les règles de l'art, avec les équipements adaptés — rainureuse et aspirateur pour des chantiers propres et sans mauvaises surprises.</p>
+        <ul class="pres-list">
+          <li><span class="pres-check">✓</span> Plans électriques sur mesure pour la construction neuve</li>
+          <li><span class="pres-check">✓</span> Rénovation complète ou partielle (cuisine, salle de bain…)</li>
+          <li><span class="pres-check">✓</span> Mise aux normes NF C 15-100</li>
+          <li><span class="pres-check">✓</span> Motorisation de portail et installation visiophone</li>
+          <li><span class="pres-check">✓</span> Devis personnalisé gratuit et sans engagement</li>
+        </ul>
+        <a href="#contact" class="btn-cta">Demander un devis gratuit →</a>
+      </div>
+      <div class="fade-in">
+        <div class="pres-card">
+          <span class="big-bolt">⚡</span>
+          <div class="pres-stats">
+            <div class="pres-stat"><strong>100%</strong><span>Aux normes</span></div>
+            <div class="pres-stat"><strong>Neuf</strong><span>&amp; Rénovation</span></div>
+            <div class="pres-stat"><strong>0 €</strong><span>Le devis</span></div>
+            <div class="pres-stat"><strong>79</strong><span>Deux-Sèvres</span></div>
+          </div>
+          <div class="siret-badge">
+            <span>🏢</span>
+            <div><span>Entreprise enregistrée</span><br><strong>SIRET 939 425 567 00012</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="section-pre">Nos prestations</span>
+      <h2>Des travaux électriques de qualité,<br>du début à la fin</h2>
+      <p>Découvrez l'ensemble de nos services et confiez votre projet à un artisan électricien de Niort.</p>
+    </div>
+    <div class="services-grid">
+      <div class="serv-card fade-in"><div class="serv-ico">🔨</div><h3>Rénovation</h3><p>Réfection partielle ou complète de votre installation. Outillage spécifique pour des chantiers propres et sans poussière excessive.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.06s"><div class="serv-ico">🏗️</div><h3>Construction neuve</h3><p>Plans électriques sur mesure selon vos besoins. Tableaux, circuits, prises — tout est dimensionné avant le premier câblage.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.12s"><div class="serv-ico">✅</div><h3>Mise aux normes</h3><p>Diagnostic et mise en conformité de votre installation selon la norme NF C 15-100 en vigueur. Sécurité garantie.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.18s"><div class="serv-ico">📋</div><h3>Tableaux électriques</h3><p>Pose, remplacement et mise à jour de votre tableau électrique avec disjoncteurs différentiels et protection optimale.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.08s"><div class="serv-ico">🚗</div><h3>Motorisation &amp; Visiophone</h3><p>Automatisation de portail, installation de visiophone et interphone. Confort et sécurité à votre entrée.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.14s"><div class="serv-ico">💡</div><h3>Éclairage &amp; prises</h3><p>Installation et remplacement d'éclairages, prises électriques, interrupteurs — intérieur comme extérieur.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.20s"><div class="serv-ico">🌐</div><h3>Courant faible</h3><p>Câblage informatique, prise TV, réseau, téléphonie. Une installation complète et bien ordonnée.</p></div>
+      <div class="serv-card fade-in" style="transition-delay:.26s"><div class="serv-ico">📄</div><h3>Devis personnalisé</h3><p>Devis gratuit et détaillé pour chaque projet. Particuliers et professionnels dans les Deux-Sèvres.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="processus">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="section-pre">Comment ça marche</span>
+      <h2>Demandez une estimation gratuite !</h2>
+      <p>Tous nos devis sont gratuits et ne vous engagent en rien. Faites estimer vos travaux et planifiez ensuite selon vos disponibilités.</p>
+    </div>
+    <div class="proc-steps">
+      <div class="proc-step fade-in">
+        <div class="proc-num">1</div>
+        <span class="proc-ico">📝</span>
+        <h3>Faites votre demande</h3>
+        <p>Par mail ou par téléphone, contactez-nous pour faire estimer gratuitement votre projet d'installation électrique.</p>
+      </div>
+      <div class="proc-step fade-in" style="transition-delay:.15s">
+        <div class="proc-num">2</div>
+        <span class="proc-ico">🔍</span>
+        <h3>Recevez votre devis</h3>
+        <p>Après une visite sur place, votre électricien vous présente une estimation gratuite pour la réalisation de vos travaux.</p>
+      </div>
+      <div class="proc-step fade-in" style="transition-delay:.3s">
+        <div class="proc-num">3</div>
+        <span class="proc-ico">🔧</span>
+        <h3>Planifiez les travaux</h3>
+        <p>Une fois le devis validé, vous planifiez les travaux avec votre électricien selon vos disponibilités.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:3rem;" class="fade-in">
+      <a href="#contact" class="btn-cta">Demander un devis →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="avis">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="section-pre">Avis clients</span>
+      <h2>Vos retours sur notre travail</h2>
+      <p>Retrouvez ci-dessous les retours de nos clients — n'hésitez pas à nous laisser le vôtre sur Google.</p>
+    </div>
+    <div class="avis-grid">
+      <div class="avis-card fade-in">
+        <div class="avis-stars">★★★★★</div>
+        <p>« Très bon artisan, travail soigné et propre. Il a su s'adapter à nos contraintes et le résultat est impeccable. Je recommande sans hésiter ! »</p>
+        <div class="avis-author"><div class="avis-avatar">ML</div><div><strong>Marie L.</strong><span>Niort — Rénovation complète</span></div></div>
+      </div>
+      <div class="avis-card fade-in" style="transition-delay:.1s">
+        <div class="avis-stars">★★★★★</div>
+        <p>« Installation du tableau électrique et mise aux normes réalisés avec sérieux. Ponctuel, professionnel, et le prix était tout à fait correct. »</p>
+        <div class="avis-author"><div class="avis-avatar">PD</div><div><strong>Philippe D.</strong><span>Chauray — Mise aux normes</span></div></div>
+      </div>
+      <div class="avis-card fade-in" style="transition-delay:.2s">
+        <div class="avis-stars">★★★★★</div>
+        <p>« Motorisation du portail et visiophone installés parfaitement. Chantier propre, délais respectés. On recommande chaudement ! »</p>
+        <div class="avis-author"><div class="avis-avatar">SB</div><div><strong>Sophie B.</strong><span>Saint-Maixent — Motorisation</span></div></div>
+      </div>
+    </div>
+    <p class="avis-note fade-in">⭐ <strong>Note 5/5</strong> — À remplacer par vos vrais avis Google / Pages Jaunes</p>
+  </div>
+</section>
+
+<section class="section" id="zone">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="section-pre">Zone d'intervention</span>
+      <h2>Niort et les Deux-Sèvres</h2>
+      <p>Basés à Niort, nous intervenons dans toute la zone des Deux-Sèvres. Contactez-nous pour confirmer la disponibilité dans votre secteur.</p>
+    </div>
+    <div class="zone-chips fade-in">
+      <span class="zone-chip main">📍 Niort</span>
+      <span class="zone-chip normal">Saint-Maixent-l'École</span>
+      <span class="zone-chip normal">Parthenay</span>
+      <span class="zone-chip normal">Bressuire</span>
+      <span class="zone-chip normal">Chauray</span>
+      <span class="zone-chip normal">Aiffres</span>
+      <span class="zone-chip normal">Échiré</span>
+      <span class="zone-chip normal">La Crèche</span>
+      <span class="zone-chip normal">Frontenay-Rohan-Rohan</span>
+      <span class="zone-chip normal">Prahecq</span>
+      <span class="zone-chip normal">Melle</span>
+      <span class="zone-chip normal">Coulonges-sur-l'Autize</span>
+      <span class="zone-chip normal">Deux-Sèvres (79)</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" style="background: var(--gris-clair);">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="section-pre">Prendre contact</span>
+      <h2>Retrouvez-nous</h2>
+      <p>Par téléphone, email ou via le formulaire en haut de page — on vous répond rapidement.</p>
+    </div>
+    <div style="display:grid; grid-template-columns: repeat(4,1fr); gap:1.2rem;" class="fade-in">
+      <div class="ci-card"><div class="ci-ico">📍</div><div class="ci-text"><strong>Adresse</strong><span>7 Rue Louis Joseph Gay Lussac<br>79000 Niort</span></div></div>
+      <div class="ci-card"><div class="ci-ico">📞</div><div class="ci-text"><strong>Téléphone</strong><a href="tel:+33">À compléter</a></div></div>
+      <div class="ci-card"><div class="ci-ico">✉️</div><div class="ci-text"><strong>Email</strong><a href="mailto:contact@anil-electricite.fr">À compléter</a></div></div>
+      <div class="ci-card"><div class="ci-ico">📸</div><div class="ci-text"><strong>Instagram</strong><a href="https://www.instagram.com/anil_electricite_generale/" target="_blank" rel="noopener">@anil_electricite_generale</a></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="display:flex; align-items:center; gap:0.8rem; margin-bottom:0.5rem;">
+        <div class="logo-bolt">⚡</div>
+        <div class="logo-text"><strong style="color:#fff;">Anil Électricité Générale</strong><span>Artisan électricien — Niort (79)</span></div>
+      </div>
+      <p>Artisan électricien basé à Niort, spécialisé dans les travaux neufs et la rénovation électrique dans les Deux-Sèvres. SIRET 939 425 567 00012.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Rénovation</a></li>
+        <li><a href="#services">Construction neuve</a></li>
+        <li><a href="#services">Mise aux normes</a></li>
+        <li><a href="#services">Tableaux électriques</a></li>
+        <li><a href="#services">Motorisation</a></li>
+        <li><a href="#services">Courant faible</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">7 Rue L.J. Gay Lussac, 79000 Niort</a></li>
+        <li><a href="tel:+33">Tél. À compléter</a></li>
+        <li><a href="mailto:contact@anil-electricite.fr">Email à compléter</a></li>
+        <li><a href="https://www.instagram.com/anil_electricite_generale/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Anil Électricité Générale — Tous droits réservés</p>
+    <p>SIRET 939 425 567 00012 · SIREN 939 425 567</p>
+  </div>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+  function submitForm(e, formId, okId) {
+    e.preventDefault();
+    document.getElementById(formId).style.display = 'none';
+    document.getElementById(okId).style.display = 'block';
+  }
+
+  // BURGER MENU
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  function openMobileMenu() {
+    burger.classList.add('open');
+    mobileMenu.classList.add('open');
+    burger.setAttribute('aria-expanded', 'true');
+    mobileMenu.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('menu-open');
+  }
+
+  function closeMobileMenu() {
+    burger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    mobileMenu.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('menu-open');
+  }
+
+  burger.addEventListener('click', () => {
+    burger.classList.contains('open') ? closeMobileMenu() : openMobileMenu();
+  });
+
+  // Toggle sous-menu Services mobile
+  const mobServicesToggle = document.getElementById('mob-services-toggle');
+  const mobServicesSub = document.getElementById('mob-services-sub');
+  mobServicesToggle.addEventListener('click', (e) => {
+    e.preventDefault();
+    const isOpen = mobServicesSub.style.display === 'block';
+    mobServicesSub.style.display = isOpen ? 'none' : 'block';
+    mobServicesToggle.classList.toggle('open', !isOpen);
+  });
+  document.querySelectorAll('.mob-link:not(.mob-toggle)').forEach(link => {
+    link.addEventListener('click', closeMobileMenu);
+  });
+</script>
+</body>
+</html>
